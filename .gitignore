@@ -1,0 +1,19 @@
+# Rebuild the two stripped demos with make
+/test-pie
+/test-nopie
+*.o
+*.debug
+
+# Local debugger output and per-executable maps
+.gdb_history
+.gdbinit
+core
+core.*
+*.core
+*.json
+*.lock
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
